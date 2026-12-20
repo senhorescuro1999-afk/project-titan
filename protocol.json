@@ -1,0 +1,416 @@
+{
+  "version": "1.1",
+  "source": "PROJECT_TITAN_Protocolo_Atualizado_v1_1.docx",
+  "phase": "Fase I • 6 semanas",
+  "sessions": [
+    {
+      "day": "Segunda",
+      "title": "Full Body A — Foundation",
+      "exercises": [
+        {
+          "id": "0-0",
+          "name": "Hack squat convencional",
+          "prep": 3,
+          "valid": 3,
+          "reps": "6–10",
+          "rir": "2–3",
+          "rest": "3–4 min",
+          "technique": "Pés firmes; tronco apoiado; descer até amplitude confortável sem perder controle pélvico; subir sem travar agressivamente."
+        },
+        {
+          "id": "0-1",
+          "name": "Remada com apoio peitoral",
+          "prep": 2,
+          "valid": 3,
+          "reps": "8–12",
+          "rir": "3–4",
+          "rest": "2–3 min",
+          "technique": "Peito apoiado; iniciar puxada sem elevar ombros; cotovelos seguem trajetória confortável; retornar controlado."
+        },
+        {
+          "id": "0-2",
+          "name": "Supino inclinado máquina neutra",
+          "prep": 2,
+          "valid": 3,
+          "reps": "8–12",
+          "rir": "3–4",
+          "rest": "2–3 min",
+          "technique": "Mesmo padrão de segunda; reduzir volume e evitar amplitude dolorosa."
+        },
+        {
+          "id": "0-3",
+          "name": "Cadeira extensora",
+          "prep": 1,
+          "valid": 2,
+          "reps": "10–15",
+          "rir": "2–3",
+          "rest": "90–120 s",
+          "technique": "Ajustar eixo da máquina ao joelho; elevar controlado; descer em 2–3 s; sem trancos."
+        },
+        {
+          "id": "0-4",
+          "name": "Mesa flexora",
+          "prep": 1,
+          "valid": 2,
+          "reps": "10–15",
+          "rir": "2–3",
+          "rest": "90–120 s",
+          "technique": "Quadril apoiado; flexionar joelhos sem arquear lombar; retorno lento."
+        },
+        {
+          "id": "0-5",
+          "name": "Elevação lateral máquina",
+          "prep": 1,
+          "valid": 2,
+          "reps": "12–20",
+          "rir": "3–4",
+          "rest": "90 s",
+          "technique": "Evitar encolher ombros; amplitude sem fisgada."
+        },
+        {
+          "id": "0-6",
+          "name": "Panturrilha em pé",
+          "prep": 1,
+          "valid": 3,
+          "reps": "8–15",
+          "rir": "2–3",
+          "rest": "90–120 s",
+          "technique": "Subida firme; pausa curta; descida controlada."
+        }
+      ]
+    },
+    {
+      "day": "Terça",
+      "title": "Fortalecimento A",
+      "exercises": [
+        {
+          "id": "1-0",
+          "name": "Respiração diafragmática 90/90",
+          "prep": 0,
+          "valid": 2,
+          "reps": "5 respirações",
+          "rir": "leve",
+          "rest": "30–60 s",
+          "technique": "Costas no chão; joelhos e quadris flexionados; expirar lentamente sem tensionar pescoço."
+        },
+        {
+          "id": "1-1",
+          "name": "Dead bug adaptado",
+          "prep": 0,
+          "valid": 3,
+          "reps": "8/lado",
+          "rir": "leve",
+          "rest": "60 s",
+          "technique": "Tronco estável; alternar pernas sem arquear lombar; braços junto ao corpo se necessário."
+        },
+        {
+          "id": "1-2",
+          "name": "Ponte unilateral",
+          "prep": 0,
+          "valid": 3,
+          "reps": "10/lado",
+          "rir": "leve",
+          "rest": "60 s",
+          "technique": "Pé apoiado; elevar quadril sem rodar a pelve; pausa de 2 s."
+        },
+        {
+          "id": "1-3",
+          "name": "Mobilidade de tornozelo",
+          "prep": 0,
+          "valid": 2,
+          "reps": "12/lado",
+          "rir": "leve",
+          "rest": "30 s",
+          "technique": "Joelho avança sobre o pé sem levantar calcanhar; não forçar dor."
+        },
+        {
+          "id": "1-4",
+          "name": "Equilíbrio unipodal",
+          "prep": 0,
+          "valid": 3,
+          "reps": "30 s/lado",
+          "rir": "leve",
+          "rest": "45 s",
+          "technique": "Apoio de um pé; quadril e joelho alinhados; perto de apoio seguro."
+        }
+      ]
+    },
+    {
+      "day": "Quarta",
+      "title": "Full Body B — Density",
+      "exercises": [
+        {
+          "id": "2-0",
+          "name": "Extensão de quadril em máquina / banco 45°",
+          "prep": 2,
+          "valid": 3,
+          "reps": "8–12",
+          "rir": "3–4",
+          "rest": "2–3 min",
+          "technique": "Movimento controlado, amplitude confortável, sem compensações. Consulte o guia original para ajustes específicos."
+        },
+        {
+          "id": "2-1",
+          "name": "Supino horizontal máquina",
+          "prep": 2,
+          "valid": 3,
+          "reps": "8–12",
+          "rir": "3–4",
+          "rest": "2–3 min",
+          "technique": "Escápulas estáveis; punhos alinhados; amplitude confortável; sem fisgada."
+        },
+        {
+          "id": "2-2",
+          "name": "Puxada neutra",
+          "prep": 2,
+          "valid": 3,
+          "reps": "8–12",
+          "rir": "3–4",
+          "rest": "2–3 min",
+          "technique": "Puxar pela frente em direção à parte superior do tórax; evitar inclinação excessiva; controlar retorno."
+        },
+        {
+          "id": "2-3",
+          "name": "Leg press 45°",
+          "prep": 2,
+          "valid": 3,
+          "reps": "10–15",
+          "rir": "2–3",
+          "rest": "3 min",
+          "technique": "Pés estáveis; joelhos seguem direção dos pés; descer até amplitude controlada; sem retirar quadril do banco."
+        },
+        {
+          "id": "2-4",
+          "name": "Cadeira flexora",
+          "prep": 1,
+          "valid": 2,
+          "reps": "10–15",
+          "rir": "2–3",
+          "rest": "90–120 s",
+          "technique": "Quadril apoiado; flexão sem impulso; retorno controlado."
+        },
+        {
+          "id": "2-5",
+          "name": "Crucifixo inverso máquina",
+          "prep": 1,
+          "valid": 2,
+          "reps": "12–20",
+          "rir": "3–4",
+          "rest": "90 s",
+          "technique": "Tronco apoiado; braços abrem em arco confortável; não compensar com lombar."
+        },
+        {
+          "id": "2-6",
+          "name": "Tríceps polia",
+          "prep": 1,
+          "valid": 2,
+          "reps": "10–15",
+          "rir": "3–4",
+          "rest": "90 s",
+          "technique": "Cotovelos próximos ao tronco; estender sem balançar; punho neutro."
+        },
+        {
+          "id": "2-7",
+          "name": "Panturrilha sentada",
+          "prep": 1,
+          "valid": 2,
+          "reps": "12–20",
+          "rir": "2–3",
+          "rest": "90 s",
+          "technique": "Joelhos estabilizados; elevar calcanhares e descer devagar."
+        }
+      ]
+    },
+    {
+      "day": "Quinta",
+      "title": "Recuperação",
+      "exercises": [
+        {
+          "id": "3-0",
+          "name": "Cardio leve opcional",
+          "prep": 0,
+          "valid": 1,
+          "reps": "20–30 min",
+          "rir": "conversável",
+          "rest": "—",
+          "technique": "Movimento controlado, amplitude confortável, sem compensações. Consulte o guia original para ajustes específicos."
+        },
+        {
+          "id": "3-1",
+          "name": "Mobilidade confortável",
+          "prep": 0,
+          "valid": 1,
+          "reps": "5–10 min",
+          "rir": "leve",
+          "rest": "—",
+          "technique": "Joelho avança sobre o pé sem levantar calcanhar; não forçar dor."
+        }
+      ]
+    },
+    {
+      "day": "Sexta",
+      "title": "Full Body C — Expansion",
+      "exercises": [
+        {
+          "id": "4-0",
+          "name": "Puxada alta na polia (pegada neutra)",
+          "prep": 2,
+          "valid": 3,
+          "reps": "8–12",
+          "rir": "3–4",
+          "rest": "2–3 min",
+          "technique": "Puxar pela frente em direção à parte superior do tórax; evitar inclinação excessiva; controlar retorno."
+        },
+        {
+          "id": "4-1",
+          "name": "Belt squat ou leg press",
+          "prep": 3,
+          "valid": 3,
+          "reps": "8–12",
+          "rir": "2–3",
+          "rest": "3–4 min",
+          "technique": "Movimento controlado, amplitude confortável, sem compensações. Consulte o guia original para ajustes específicos."
+        },
+        {
+          "id": "4-2",
+          "name": "Supino inclinado máquina",
+          "prep": 2,
+          "valid": 2,
+          "reps": "8–12",
+          "rir": "3–4",
+          "rest": "2–3 min",
+          "technique": "Mesmo padrão de segunda; reduzir volume e evitar amplitude dolorosa."
+        },
+        {
+          "id": "4-3",
+          "name": "Remada unilateral apoiada",
+          "prep": 1,
+          "valid": 3,
+          "reps": "8–12",
+          "rir": "3–4",
+          "rest": "2–3 min",
+          "technique": "Apoiar tronco; puxar cotovelo para quadril; evitar rotação do tronco; retorno controlado."
+        },
+        {
+          "id": "4-4",
+          "name": "Elevação pélvica máquina",
+          "prep": 2,
+          "valid": 2,
+          "reps": "8–12",
+          "rir": "2–3",
+          "rest": "2 min",
+          "technique": "Apoiar escápulas e pelve; estender quadril sem hiperestender lombar; pausar no topo."
+        },
+        {
+          "id": "4-5",
+          "name": "Cadeira adutora",
+          "prep": 1,
+          "valid": 2,
+          "reps": "12–15",
+          "rir": "2–3",
+          "rest": "90 s",
+          "technique": "Quadril apoiado; fechar pernas sem impulso; retornar lentamente."
+        },
+        {
+          "id": "4-6",
+          "name": "Elevação lateral máquina",
+          "prep": 1,
+          "valid": 2,
+          "reps": "12–20",
+          "rir": "3–4",
+          "rest": "90 s",
+          "technique": "Evitar encolher ombros; amplitude sem fisgada."
+        },
+        {
+          "id": "4-7",
+          "name": "Rosca Scott máquina",
+          "prep": 1,
+          "valid": 2,
+          "reps": "10–15",
+          "rir": "3–4",
+          "rest": "90 s",
+          "technique": "Braços apoiados; punhos alinhados; flexionar sem tirar braço do banco; não forçar extensão final."
+        },
+        {
+          "id": "4-8",
+          "name": "Panturrilha em pé",
+          "prep": 1,
+          "valid": 3,
+          "reps": "10–15",
+          "rir": "2–3",
+          "rest": "90 s",
+          "technique": "Subida firme; pausa curta; descida controlada."
+        }
+      ]
+    },
+    {
+      "day": "Sábado",
+      "title": "Fortalecimento B — opcional",
+      "exercises": [
+        {
+          "id": "5-0",
+          "name": "Transições quadril 90/90",
+          "prep": 0,
+          "valid": 2,
+          "reps": "8/lado",
+          "rir": "leve",
+          "rest": "30 s",
+          "technique": "Movimento controlado, amplitude confortável, sem compensações. Consulte o guia original para ajustes específicos."
+        },
+        {
+          "id": "5-1",
+          "name": "Mobilidade de adutores",
+          "prep": 0,
+          "valid": 2,
+          "reps": "10/lado",
+          "rir": "leve",
+          "rest": "30 s",
+          "technique": "Movimento suave de quadril com tronco estável; adaptar apoio dos braços."
+        },
+        {
+          "id": "5-2",
+          "name": "Nordic reverso curto",
+          "prep": 0,
+          "valid": 2,
+          "reps": "6–10",
+          "rir": "leve",
+          "rest": "60 s",
+          "technique": "Joelhos apoiados; inclinar tronco para trás em bloco, amplitude curta e sem sintomas."
+        },
+        {
+          "id": "5-3",
+          "name": "Elevação tibial anterior",
+          "prep": 0,
+          "valid": 3,
+          "reps": "15–20",
+          "rir": "leve",
+          "rest": "60 s",
+          "technique": "Costas apoiadas na parede; elevar ponta dos pés e descer devagar."
+        },
+        {
+          "id": "5-4",
+          "name": "Isometria panturrilha",
+          "prep": 0,
+          "valid": 2,
+          "reps": "20–30 s/lado",
+          "rir": "leve",
+          "rest": "45 s",
+          "technique": "Elevar calcanhar até posição média e sustentar sem dor."
+        }
+      ]
+    },
+    {
+      "day": "Domingo",
+      "title": "Descanso e revisão",
+      "exercises": []
+    }
+  ],
+  "progression": [
+    "Semana 1: RIR 3–4; reduzir uma série válida nos exercícios originalmente com três séries.",
+    "Semana 2: RIR ~3; consolidar técnica e tolerância.",
+    "Semana 3: RIR 2–3; progredir repetições.",
+    "Semana 4: RIR ~2; aumentar carga somente ao atingir topo da faixa com técnica.",
+    "Semana 5: RIR 1–2 apenas em exercícios liberados e sem sintomas.",
+    "Semana 6: deload e reavaliação."
+  ]
+}
